@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#140 Basic To Do - Beginner</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><rect x="9" y="5" width="34" height="42" rx="3" fill="#fffdf6" stroke="#9a3b26" stroke-width="3"/><path d="M16 18l4 4 7-8M16 33l4 4 7-8" stroke="#2e7d32" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M31 18h7M31 33h7" stroke="#b9a67f" stroke-width="3" stroke-linecap="round"/></svg>
+<div><h1>#140 Basic To Do</h1><p>Beginner &middot; A simple task list that remembers</p></div></header>
+<main>
+<section class="sheet"><form id="form">
+<input id="title" placeholder="What needs doing?" maxlength="140" aria-label="Task title">
+<select id="priority" aria-label="Priority"><option>Medium</option><option>High</option><option>Low</option></select>
+<input id="due" type="date" aria-label="Due date">
+<button type="submit" id="submitBtn">Add task</button></form>
+<p class="err" id="err" role="alert"></p>
+<div class="stats" id="stats"></div>
+<div class="tools" id="filters">
+<button data-f="all" class="on">All</button><button data-f="active">Active</button><button data-f="done">Completed</button><button data-f="high">High priority</button>
+<input id="search" placeholder="Search tasks..." style="flex:1;min-width:160px" aria-label="Search tasks">
+</div>
+<ul id="list"></ul><p class="empty" id="empty" hidden>No tasks match. Add one above.</p>
+<div class="tools"><button class="ghost" id="clearDone">Clear completed</button><button class="ghost" id="sortBtn">Sort: newest first</button></div>
+</section></main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
